@@ -98,6 +98,8 @@
                         <i class="fas fa-fw fa-table"></i>
                         <span>Admin</span></a>
                 </li>
+
+                {{-- Hello World --}}
             @endif
 
             <!-- Nav Item - Tables -->
