@@ -15,6 +15,7 @@ return Application::configure(basePath: dirname(__DIR__))
             'adminAuthenticate' => \App\Http\Middleware\AdminAuthMiddleware::class,
             'instructorAuthenticate' => \App\Http\Middleware\InstructorAuthMiddleware::class,
             'studentAuthenticate' => \App\Http\Middleware\StudentAuthMiddleware::class,
+            'isSuper' => \App\Http\Middleware\RoleMiddleware::class,
         ]);
     })
     ->withExceptions(function (Exceptions $exceptions) {

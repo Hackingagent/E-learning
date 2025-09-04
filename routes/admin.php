@@ -24,8 +24,8 @@ Route::prefix('admin')->group( function() {
 
 
         // Managing Admin Route
-        Route::get('/admin', [AdminController::class, 'showAdmin'])->name('admin.admin');
-        Route::post('/register-admin', [AdminController::class, 'registerAdmin'])->name('admin.register');
+        Route::get('/admin', [AdminController::class, 'showAdmin'])->name('admin.admin')->middleware('isSuper');
+        Route::post('/register-admin', [AdminController::class, 'registerAdmin'])->name('admin.register')->middleware('isSuper');
 
 
         Route::get('logout', [AuthController::class, 'logout'])->name('admin.logout');

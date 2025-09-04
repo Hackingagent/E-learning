@@ -91,12 +91,14 @@
                     <span>Instructors</span></a>
             </li>
 
-            <!-- Nav Item - Tables -->
-            <li class="nav-item">
-                <a class="nav-link" href="{{ route('admin.admin') }}">
-                    <i class="fas fa-fw fa-table"></i>
-                    <span>Admin</span></a>
-            </li>
+            @if (Auth::guard('admin')->user()->role === 'super_admin')
+                <!-- Nav Item - Tables -->
+                <li class="nav-item">
+                    <a class="nav-link" href="{{ route('admin.admin') }}">
+                        <i class="fas fa-fw fa-table"></i>
+                        <span>Admin</span></a>
+                </li>
+            @endif
 
             <!-- Nav Item - Tables -->
             <li class="nav-item">
